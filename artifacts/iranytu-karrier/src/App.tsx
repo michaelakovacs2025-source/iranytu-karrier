@@ -1286,7 +1286,65 @@ useEffect(() => {
 <p>Az Adatkezelő a neki megadott személyes adatokat nem ellenőrzi. A megadott adatok helyességéért, valódiságáért kizárólag az azt megadó személy a felelős. Bármely Felhasználó e-mail címének megadásakor egyben felelősséget vállal azért, hogy a megadott e-mail címről kizárólag ő veszi igénybe a szolgáltatást.</p>
       </section>
 )}
+{page === 'imprint' && (
+  <section className="privacy-document">
+    <h2>
+      {lang === 'hu' ? 'A weboldal üzemeltetője' :
+       lang === 'de' ? 'Betreiber der Website' :
+       'Website operator'}
+    </h2>
 
+    <p><strong>
+      {lang === 'hu' ? 'Név:' : lang === 'de' ? 'Name:' : 'Name:'}
+    </strong> Kovács-Pajor Michaela egyéni vállalkozó</p>
+
+    <p><strong>
+      {lang === 'hu' ? 'Székhely:' : lang === 'de' ? 'Sitz:' : 'Registered address:'}
+    </strong> 2030 Érd, Iglice utca 1.</p>
+
+    <p><strong>
+      {lang === 'hu' ? 'Adószám:' : lang === 'de' ? 'Steuernummer:' : 'Tax number:'}
+    </strong> 68437978-1-33</p>
+
+    <p><strong>
+      {lang === 'hu' ? 'Egyéni vállalkozói nyilvántartási szám:' :
+       lang === 'de' ? 'Registrierungsnummer:' :
+       'Sole proprietor registration number:'}
+    </strong> 51746449</p>
+
+    <p><strong>
+      {lang === 'hu' ? 'Nyilvántartó hatóság:' :
+       lang === 'de' ? 'Registrierungsbehörde:' :
+       'Registration authority:'}
+    </strong> Pest Vármegyei Adó- és Vámigazgatósága</p>
+
+    <h2>
+      {lang === 'hu' ? 'Kapcsolattartás' :
+       lang === 'de' ? 'Kontakt' : 'Contact'}
+    </h2>
+
+    <p><strong>E-mail:</strong> michaela.kovacs2025@gmail.com</p>
+    <p><strong>{lang === 'hu' ? 'Telefon:' : lang === 'de' ? 'Telefon:' : 'Phone:'}</strong> +36 30 594 8322</p>
+
+    <h2>
+      {lang === 'hu' ? 'A weboldal címe' :
+       lang === 'de' ? 'Website-Adresse' : 'Website address'}
+    </h2>
+
+    <p>https://michaelakovacs2025-source.github.io/iranytu-karrier</p>
+
+    <h2>
+      {lang === 'hu' ? 'Tárhelyszolgáltató' :
+       lang === 'de' ? 'Hosting-Anbieter' : 'Hosting provider'}
+    </h2>
+
+    <p>
+      {lang === 'hu' ? 'A tárhelyszolgáltató hivatalos adatai egyeztetés alatt állnak.' :
+       lang === 'de' ? 'Die offiziellen Angaben zum Hosting-Anbieter werden noch abgestimmt.' :
+       'The official hosting provider details are still being confirmed.'}
+    </p>
+  </section>
+)}
       </div>
     </section>
     {page !== 'contact' && <CTA lang={lang} t={t} />}
