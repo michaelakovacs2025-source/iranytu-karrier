@@ -889,23 +889,52 @@ useEffect(() => {
     <h3>{name}</h3>
     <p>{text}</p>
 
-    {index === 0 && (
-      <a href={workshopLinks[0]} target="_blank" rel="noopener noreferrer" className="button" style={{ marginTop: 16 }}>
-        Álláskeresési workshop – Facebook-esemény
-      </a>
-    )}
-
-    {index === 1 && (
-      <a href={workshopLinks[1]} target="_blank" rel="noopener noreferrer" className="button" style={{ marginTop: 16 }}>
-        Önismereti workshop – Facebook-esemény
+    {index < 2 && (
+      <a
+        href={workshopLinks[index]}
+        target="_blank"
+        rel="noopener noreferrer"
+        style={{
+          display: 'inline-flex',
+          alignItems: 'center',
+          gap: 8,
+          marginTop: 16,
+          padding: '10px 18px',
+          background: '#FFFFFF',
+          color: '#2E4984',
+          border: '1px solid #D9DDE2',
+          borderRadius: 8,
+          textDecoration: 'none',
+          fontWeight: 600,
+          fontSize: 14,
+        }}
+      >
+        Facebook esemény
       </a>
     )}
 
     {index === 3 && (
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 16 }}>
+      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 10, marginTop: 16 }}>
         {workshopLinks.slice(2).map((url, i) => (
-          <a key={url} href={url} target="_blank" rel="noopener noreferrer" className="button">
-            {`Csoportos szupervízió – ${i + 1}. esemény`}
+          <a
+            key={url}
+            href={url}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              padding: '10px 18px',
+              background: '#FFFFFF',
+              color: '#2E4984',
+              border: '1px solid #D9DDE2',
+              borderRadius: 8,
+              textDecoration: 'none',
+              fontWeight: 600,
+              fontSize: 14,
+            }}
+          >
+            Facebook esemény
           </a>
         ))}
       </div>
