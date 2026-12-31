@@ -349,6 +349,15 @@ const pageNames = Object.keys(paths) as PageKey[];
 const serviceItems: MenuPage[] = ['career', 'supervision', 'workshops'];
 const resourceItems: MenuPage[] = ['articles', 'videos', 'faq'];
 
+const workshopLinks = [
+  "https://www.facebook.com/events/1835169011062626/",
+  "https://www.facebook.com/events/2074717446565843/",
+  "https://www.facebook.com/events/1143688498448137/",
+  "https://www.facebook.com/events/1701337644990750/",
+  "https://www.facebook.com/events/2078606659515158/",
+];
+
+
 
 function resolvePath(path: string): { lang: Language; key: PageKey } {
   const parts = path.split('/').filter(Boolean);
@@ -873,7 +882,47 @@ useEffect(() => {
           <h2>{t.sections.approach}</h2><p>{t.aboutWhy}</p><h2>{t.sections.brings}</h2><ul className="check-list">{t.experience.map((x) => <li key={x}>{x}</li>)}</ul><h2>{t.sections.forWhom}</h2><p>{lang === 'hu' ? 'Elsősorban autista és ADHD-s felnőttekkel dolgozom, akik szeretnének tudatosabban eligazodni a munka világában: első állásukat keresik, pályát váltanának, vagy jobban megértenék saját munkahelyi működésüket.' : lang === 'de' ? 'Ich arbeite vor allem mit autistischen Erwachsenen und Erwachsenen mit ADHS, die sich bewusster in der Arbeitswelt orientieren möchten – beim Einstieg, bei einer beruflichen Veränderung oder beim besseren Verständnis des eigenen Arbeitsalltags.' : 'I work primarily with autistic and ADHD adults who want to navigate work more intentionally—whether looking for their first role, considering a change or trying to understand their current working life.'}</p><p>{lang === 'hu' ? 'Nem kell előre pontosan tudnod, mire van szükséged. Elég, ha van egy kérdésed, nehézséged vagy célod, amelyen szeretnél dolgozni.' : lang === 'de' ? 'Du musst noch nicht genau wissen, was du brauchst. Eine Frage, Herausforderung oder ein Ziel reicht als Anfang.' : 'You do not need to know exactly what you need yet. A question, challenge or goal is enough to begin.'}</p><AppLink lang={lang} page="contact" className="button" data-testid="button-about-contact">{t.introCta}<ArrowRight size={16} /></AppLink>
         </Article>}
         {page === 'career' && <Article aside={t.sections.situations}><h2>{t.sections.situations}</h2><p>{lang === 'hu' ? 'Nem mindig könnyű megtalálni a helyedet a munka világában. A közös munkánkba jobban megismerheted az erősségeidet, felismerheted a fontos munkafeltételeket, és tudatosabb döntéseket hozhatsz.' : lang === 'de' ? 'Den eigenen Platz im Berufsleben zu finden, ist nicht immer leicht. Gemeinsam erkunden wir deine Stärken und wichtigen Arbeitsbedingungen, damit du bewusster entscheiden kannst.' : 'It is not always easy to find your place at work. Together, we explore your strengths and the conditions that matter, so you can make more informed choices.'}</p><ul className="check-list">{t.careerList.map((item) => <li key={item}>{item}</li>)}</ul><p>{lang === 'hu' ? 'Nem kell minden felsorolt helyzetben magadra ismerned. A közös munkánk abból indul ki, ami számodra most a legfontosabb.' : lang === 'de' ? 'Du musst dich nicht in allen Punkten wiederfinden. Wir beginnen mit dem, was dir jetzt am wichtigsten ist.' : 'You do not need to identify with every point. We begin with what matters most to you right now.'}</p><h2>{t.sections.questions}</h2>{t.topics.map((topic, i) => <div key={topic}><h3>{i + 1}. {topic}</h3><p>{t.topicAnswers[i]}</p></div>)}<h2>{t.sections.how}</h2><ul className="check-list">{t.steps.map((step) => <li key={step}>{step}</li>)}</ul><p>{lang === 'hu' ? 'A cél nem az, hogy minden helyzetre egyetlen helyes választ találjunk. A lehetőségeket nézzük meg, és azt, melyik illik leginkább az élethelyzetedhez.' : lang === 'de' ? 'Es geht nicht um eine einzige richtige Antwort. Wir betrachten die Möglichkeiten und welche am besten zu deiner Lebenssituation passt.' : 'The aim is not to find one right answer for every situation. We explore the options and what fits your life best.'}</p><h2>{t.sections.rates}</h2><PricePanel t={t} /><p>{t.priceExplain}</p><p>{t.trust}</p><AppLink lang={lang} page="contact" className="button" style={{ marginTop: 24 }} data-tesid="button-career-contact">{t.introCta}<ArrowRight size={16} /></AppLink></Article>}
-        {page === 'workshops' && <Article aside={t.sections.groups}><p>{lang === 'hu' ? 'A munka világában felmerülő kérdéseinkkel sokszor egyedül maradunk. Mások tapasztalatai, a közös gondolkodás és a gyakorlati feladatok új nézőpontokat adhatnak.' : lang === 'de' ? 'Mit Fragen aus dem Berufsleben bleiben wir oft allein. Erfahrungen anderer, gemeinsames Nachdenken und praktische Übungen eröffnen neue Perspektiven.' : 'We are often left alone with questions about work. Other people’s experiences, shared reflection and practical activities can open up new perspectives.'}</p><p>{lang === 'hu' ? 'A foglalkozásokon a mindennapi életből vett helyzetekkel dolgozunk, és olyan megoldásokat keresünk, amelyeket a résztvevők a saját helyzetükben is hasznosíthatnak.' : lang === 'de' ? 'Wir arbeiten mit Situationen aus dem Alltag und suchen nach Ansätzen, die Teilnehmende in ihrer eigenen Situation nutzen können.' : 'We work with situations from everyday life and look for approaches participants can use in their own context.'}</p><h2>{t.sections.groups}</h2><div className="resource-grid">{t.workshops.map(([name, text]) => <article className="resource-card" key={name}><span className="eyebrow">{t.nav.workshops}</span><h3>{name}</h3><p>{text}</p></article>)}</div><p style={{ marginTop: 28 }}>{t.available}</p><AppLink lang={lang} page="contact" className="button" data-testid="button-workshop-contact">{t.interest}<ArrowRight size={16} /></AppLink></Article>}
+        {page === 'workshops' && <Article aside={t.sections.groups}><p>{lang === 'hu' ? 'A munka világában felmerülő kérdéseinkkel sokszor egyedül maradunk. Mások tapasztalatai, a közös gondolkodás és a gyakorlati feladatok új nézőpontokat adhatnak.' : lang === 'de' ? 'Mit Fragen aus dem Berufsleben bleiben wir oft allein. Erfahrungen anderer, gemeinsames Nachdenken und praktische Übungen eröffnen neue Perspektiven.' : 'We are often left alone with questions about work. Other people’s experiences, shared reflection and practical activities can open up new perspectives.'}</p><p>{lang === 'hu' ? 'A foglalkozásokon a mindennapi életből vett helyzetekkel dolgozunk, és olyan megoldásokat keresünk, amelyeket a résztvevők a saját helyzetükben is hasznosíthatnak.' : lang === 'de' ? 'Wir arbeiten mit Situationen aus dem Alltag und suchen nach Ansätzen, die Teilnehmende in ihrer eigenen Situation nutzen können.' : 'We work with situations from everyday life and look for approaches participants can use in their own context.'}</p><h2>{t.sections.groups}</h2><div className="resource-grid">
+{t.workshops.map(([name, text], index) => (
+  <article className="resource-card" key={name}>
+    <span className="eyebrow">{t.nav.workshops}</span>
+    <h3>{name}</h3>
+    <p>{text}</p>
+
+    {index < 2 && (
+      <a
+        href={workshopLinks[index]}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="button"
+        style={{ marginTop: 12 }}
+      >
+        {lang === 'hu' ? 'Esemény megtekintése' : lang === 'de' ? 'Veranstaltung ansehen' : 'View event'}
+      </a>
+    )}
+
+    {index === 3 && (
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 12 }}>
+        {workshopLinks.slice(2).map((url, linkIndex) => (
+          <a
+            key={url}
+            href={url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="button"
+          >
+            {lang === 'hu'
+              ? `Szupervíziós esemény ${linkIndex + 1}`
+              : lang === 'de'
+                ? `Supervisionsveranstaltung ${linkIndex + 1}`
+                : `Supervision event ${linkIndex + 1}`}
+          </a>
+        ))}
+      </div>
+    )}
+  </article>
+))}
+ <article className="resource-card" key={name}><span className="eyebrow">{t.nav.workshops}</span><h3>{name}</h3><p>{text}</p></article>)}</div><p style={{ marginTop: 28 }}>{t.available}</p><AppLink lang={lang} page="contact" className="button" data-testid="button-workshop-contact">{t.interest}<ArrowRight size={16} /></AppLink></Article>}
         {page === 'supervision' && <Article aside={t.page.supervision[0]}><h2 style={{ fontSize: 'clamp(18px, 2.3vw, 32px)', fontWeight: 700, whiteSpace: 'nowrap', letterSpacing: '-0.03em' }}>{t.page.supervision[0]}</h2><p className="supervision-lead">{t.page.supervision[1]}</p>{t.supervisionParagraphs.map((paragraph) => <p key={paragraph} style={{ marginBottom: '24px' }}>{paragraph}</p>)}<AppLink lang={lang} page="contact" className="button" style={{ marginTop: '32px' }} data-testid="button-supervision-contact">{t.linkContact}<ArrowRight size={16} /></AppLink></Article>}
         {page === 'prices' && <Article aside={t.sections.rates}><h2>{t.pricesTitle}</h2><PricePanel t={t} /><p>{t.priceExplain}</p><p>{lang === 'hu' ? 'Az első beszélgetés után te döntöd el, szeretnéd-e folytatni a közös munkát.' : lang === 'de' ? 'Nach dem Erstgespräch entscheidest du selbst, ob du die Zusammenarbeit fortsetzen möchtest.' : 'After the introductory call, you decide whether you would like to continue.'}</p><h2>{t.sections.goodToKnow}</h2><p>{t.trust}</p><AppLink lang={lang} page="contact" className="button" data-testid="button-pricing-contact">{t.linkIntro}<ArrowRight size={16} /></AppLink></Article>}
         {page === 'articles' && <Article aside={t.page.articles[0]}><p>{lang === 'hu' ? 'Hogyan találhatod meg a hozzád illő munkát? Hogyan ismerheted fel az erősségeidet? Mit tehetsz, ha a munkahelyi elvárások túl sok energiát igényelnek?' : lang === 'de' ? 'Wie findest du passende Arbeit? Wie erkennst du deine Stärken? Was kannst du tun, wenn berufliche Anforderungen zu viel Energie kosten?' : 'How can you find work that suits you? How can you recognise your strengths? What can help when work demands too much energy?'}</p><div className="resource-grid">{t.knowledge.map((name, i) => <article className="resource-card" key={name}><span className="eyebrow">{lang === 'hu' ? 'Útmutató' : lang === 'de' ? 'Perspektive' : 'Field note'} · 0{i + 1}</span><h3>{name}</h3><p>{t.knowledgeText[i]}</p></article>)}</div><h2>{t.sections.blog}</h2><p>{lang === 'hu' ? 'A cikkekben felvetett kérdéseket a saját helyzetedre is alkalmazhatod. Nem kell minden tanácsot magadra érvényesnek tekintened: azt keresd, ami neked valóban hasznos.' : lang === 'de' ? 'Du kannst die Fragen aus den Artikeln auf deine eigene Situation beziehen. Nicht jeder Hinweis muss für dich passen – nimm mit, was tatsächlich hilfreich ist.' : 'You can apply the questions in these articles to your own situation. Not every suggestion needs to fit; look for what is genuinely useful to you.'}</p><AppLink lang={lang} page="career" className="button secondary small" data-testid="link-articles-career">{t.allServices}<ArrowRight size={16} /></AppLink></Article>}
