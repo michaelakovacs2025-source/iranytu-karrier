@@ -75,7 +75,7 @@ const paths: Record<PageKey, string> = {
 
 const copy = {
   hu: {
-    brand: 'Iránytű Neurodiverz Karrier Műhely', tagline: 'Karrier a saját utadon',
+    brand: 'Iránytű Neurodiverz Karrier Program', tagline: 'Karrier a saját utadon',
     nav: { about: 'Rólam', services: 'Szolgáltatások', career: 'Karrier mentorálás', mentoring: 'Mentorálás', supervision: 'Szupervízió', workshops: 'Csoportos workshopok', prices: 'Árak', library: 'Tudástár', articles: 'Cikkek', videos: 'Videók', faq: 'Gyakori kérdések', contact: 'Kapcsolat' },
     homeEyebrow: 'Karriertámogatás autista és ADHD-s felnőtteknek',
     homeTitle: 'Találd meg a hozzád illő irányt a munka világában.', 
@@ -153,7 +153,7 @@ const copy = {
     ],
     contactStep: 'Ha még nem tudod pontosan, milyen támogatásra lenne szükséged, egy 30 perces, díjmentes első beszélgetésen áttekinthetjük a helyzetedet, a céljaidat és a lehetséges együttműködést. Az első beszélgetés nem jelent elköteleződést.',
     formTitle: 'Üzenetküldés', name: 'Név', email: 'E-mail-cím', need: 'Miben szeretnél segítséget kapni?', preference: 'Kapcsolattartási preferencia (opcionális)', emailPref: 'E-mail', phonePref: 'Telefon', consent: 'Elolvastam az adatkezelési tájékoztatót.', submit: 'Jelentkezés elküldése',
-    formNotice: 'A kitöltött levél a saját e-mail-alkalmazásodban nyílik meg. Az üzenet elküldéséhez ott még nyomd meg a Küldés gombot.',
+    formNotice: 'Köszönjük a jelentkezésed! Üzeneted sikeresen megérkezett. Hamarosan felvesszük veled a kapcsolatot.',
     newsletterTitle: 'Hírlevél',
     newsletterText: 'Szeretnél e-mailben értesülni az új cikkekről, videókról és programokról? Add meg a nevedet és az e-mail-címedet. A feliratkozási kérelem kitöltött levélként nyílik meg a levelezőalkalmazásodban.',
     newsletterSubmit: 'Feliratkozási kérelem',
@@ -165,11 +165,11 @@ const copy = {
     videoOpenOriginal: 'Videó megnyitása a szolgáltatónál',
     youtubeUpload: 'Videó feltöltése YouTube-ra', vimeoUpload: 'Videó feltöltése Vimeo-ra',
     legalDraft: 'Fontos: az adatkezelési tájékoztató és az impresszum adatok hiányában csak előkészítési vázlatként kezelhető. Ez a szöveg nem végleges jogi tájékoztatás; publikálás előtt a tényleges adatkezelési folyamatokhoz kell igazítani és szakértővel ellenőriztetni.',
-    footerLine: 'Iránytű Neurodiverz Karrier Műhely', explore: 'Felfedezés', footerContact: 'Kapcsolat', copyright: 'Minden jog fenntartva.', cookie: 'Adatkezelési tájékoztató', imprint: 'Impresszum',
+    footerLine: 'Iránytű Neurodiverz Karrier Program', explore: 'Felfedezés', footerContact: 'Kapcsolat', copyright: 'Minden jog fenntartva.', cookie: 'Adatkezelési tájékoztató', imprint: 'Impresszum',
     linkIntro: 'Díjmentes első beszélgetést kérek', linkContact: 'Kapcsolatfelvétel', allServices: 'Szolgáltatások megtekintése', available: 'Az időpontokat, helyszínt, létszámot és díjat az egyes programok meghirdetésekor tesszük közzé.', interest: 'Érdeklődöm a programokról',
   },
   en: {
-    brand: 'Iránytű Neurodiverz Karrier Műhely', tagline: 'A career on your own terms',
+    brand: 'Iránytű Neurodiverz Karrier Program', tagline: 'A career on your own terms',
     nav: { about: 'About me', services: 'Services', career: 'Career mentoring', mentoring: 'Mentoring', supervision: 'Supervision', workshops: 'Group workshops', prices: 'Pricing', library: 'Resources', articles: 'Articles', videos: 'Videos', faq: 'FAQs', contact: 'Contact' },
     homeEyebrow: 'Career support for autistic and ADHD adults', homeTitle: 'Find a direction in work that feels right for you.',
     homeNote: 'You do not have to become someone else to find your place in the world of work.',
@@ -240,7 +240,7 @@ const copy = {
     ],
     contactStep: 'If you are not yet sure what kind of support you need, we can use a free 30-minute introductory call to discuss your situation, goals and possible ways of working together. The conversation does not commit you to anything.',
     formTitle: 'Send a message', name: 'Name', email: 'Email address', need: 'What would you like support with?', preference: 'Preferred way to get in touch (optional)', emailPref: 'Email', phonePref: 'Phone', consent: 'I have read the privacy information.', submit: 'Send enquiry',
-    formNotice: 'A draft email opens in your email app with the form details filled in. Press Send there to deliver your message.',
+    formNotice: 'Thank you for your enquiry! Your message has been received successfully. We will get in touch with you soon.',
     newsletterTitle: 'Newsletter',
     newsletterText: 'Would you like occasional email updates about new articles, videos and programmes? Enter your name and email address. A pre-filled request will open in your email app.',
     newsletterSubmit: 'Request subscription',
@@ -252,11 +252,11 @@ const copy = {
     videoOpenOriginal: 'Open video on its platform',
     youtubeUpload: 'Upload a video to YouTube', vimeoUpload: 'Upload a video to Vimeo',
     legalDraft: 'Important: the privacy information and imprint are only preparation drafts because business details and actual data practices have not been supplied. This is not final legal guidance; the pages must be completed for the real service and reviewed before publication.',
-    footerLine: 'Iránytű Neurodiverz Karrier Műhely', explore: 'Explore', footerContact: 'Contact', copyright: 'All rights reserved.', cookie: 'Privacy information', imprint: 'Imprint',
+    footerLine: 'Iránytű Neurodiverz Karrier Program', explore: 'Explore', footerContact: 'Contact', copyright: 'All rights reserved.', cookie: 'Privacy information', imprint: 'Imprint',
     linkIntro: 'Request a free introductory call', linkContact: 'Get in touch', allServices: 'Explore services', available: 'Dates, venue, group size and fees will be shared when each programme is announced.', interest: 'Ask about group programmes',
   },
   de: {
-    brand: 'Iránytű Neurodiverz Karrier Műhely', tagline: 'Beruflich den eigenen Weg finden',
+    brand: 'Iránytű Neurodiverz Karrier Program', tagline: 'Beruflich den eigenen Weg finden',
     nav: { about: 'Über mich', services: 'Angebote', career: 'Karriere-Mentoring', mentoring: 'Mentoring', supervision: 'Supervision', workshops: 'Gruppenworkshops', prices: 'Preise', library: 'Wissenswertes', articles: 'Artikel', videos: 'Videos', faq: 'Häufige Fragen', contact: 'Kontakt' },
     homeEyebrow: 'Berufliche Unterstützung für autistische Erwachsene und Erwachsene mit ADHS',
     homeTitle: 'Finde eine berufliche Richtung, die zu dir passt.',
@@ -328,7 +328,7 @@ const copy = {
     ],
     contactStep: 'Wenn du noch nicht genau weißt, welche Unterstützung du brauchst, können wir deine Situation, Ziele und eine mögliche Zusammenarbeit in einem kostenlosen 30-minütigen Erstgespräch besprechen. Das Gespräch verpflichtet dich zu nichts.',
     formTitle: 'Nachricht senden', name: 'Name', email: 'E-Mail-Adresse', need: 'Wobei wünschst du dir Unterstützung?', preference: 'Bevorzugter Kontaktweg (optional)', emailPref: 'E-Mail', phonePref: 'Telefon', consent: 'Ich habe die Datenschutzhinweise gelesen.', submit: 'Anfrage senden',
-    formNotice: 'Ein E-Mail-Entwurf mit den Formularangaben wird in deinem E-Mail-Programm geöffnet. Zum Senden musst du dort noch auf „Senden“ klicken.',
+    formNotice: 'Vielen Dank für deine Anfrage! Deine Nachricht wurde erfolgreich übermittelt. Wir melden uns in Kürze bei dir.',
     newsletterTitle: 'Newsletter',
     newsletterText: 'Möchtest du gelegentlich per E-Mail Neuigkeiten zu Artikeln, Videos und Angeboten erhalten? Gib deinen Namen und deine E-Mail-Adresse ein. Eine vorausgefüllte Anfrage öffnet sich in deiner E-Mail-App.',
     newsletterSubmit: 'Anmeldung anfragen',
@@ -340,14 +340,14 @@ const copy = {
     videoOpenOriginal: 'Video auf der Plattform öffnen',
     youtubeUpload: 'Video auf YouTube hochladen', vimeoUpload: 'Video auf Vimeo hochladen',
     legalDraft: 'Wichtig: Datenschutzhinweise und Impressum sind mangels Geschäftsdaten und Informationen zu tatsächlichen Datenverarbeitungen nur Entwürfe. Dies ist keine abschließende Rechtsberatung; vor der Veröffentlichung müssen die Texte angepasst und geprüft werden.',
-    footerLine: 'Iránytű Neurodiverz Karrier Műhely', explore: 'Entdecken', footerContact: 'Kontakt', copyright: 'Alle Rechte vorbehalten.', cookie: 'Datenschutzhinweise', imprint: 'Impressum',
+    footerLine: 'Iránytű Neurodiverz Karrier Program', explore: 'Entdecken', footerContact: 'Kontakt', copyright: 'Alle Rechte vorbehalten.', cookie: 'Datenschutzhinweise', imprint: 'Impressum',
     linkIntro: 'Kostenloses Erstgespräch anfragen', linkContact: 'Kontakt aufnehmen', allServices: 'Angebote ansehen', available: 'Termine, Ort, Gruppengröße und Preise werden bei der Ausschreibung des jeweiligen Angebots bekanntgegeben.', interest: 'Interesse an Gruppenangeboten',
   },
 } as const;
 
 const pageNames = Object.keys(paths) as PageKey[];
 const serviceItems: MenuPage[] = ['career', 'supervision', 'workshops'];
-const resourceItems: MenuPage[] = ['videos', 'faq'];
+const resourceItems: MenuPage[] = ['articles', 'videos', 'faq'];
 
 
 function resolvePath(path: string): { lang: Language; key: PageKey } {
@@ -364,9 +364,25 @@ function localizedPath(lang: Language, key: PageKey) {
   return lang === 'hu' ? base : `/${lang}${base === '/' ? '' : base}`;
 }
 
+
 function AppLink({ lang, page, className, children, ...props }: { lang: Language; page: PageKey; className?: string; children: ReactNode; [key: string]: unknown }) {
+  if (page === 'articles') {
+    return (
+      <a
+        href="https://www.hrportal.hu/hrblog/postlist/Michaela"
+        target="_blank"
+        rel="noopener noreferrer"
+        className={className}
+        {...props}
+      >
+        {children}
+      </a>
+    );
+  }
+
   return <Link href={localizedPath(lang, page)} className={className} {...props}>{children}</Link>;
 }
+
 
 function Site() {
   const [location] = useLocation();
@@ -438,29 +454,29 @@ function Site() {
 
   
   
+
 const submit = async (event: FormEvent<HTMLFormElement>) => {
   event.preventDefault();
 
   const form = event.currentTarget;
   const values = new FormData(form);
+
   const turnstileToken = window.turnstile?.getResponse(
-  turnstileWidgetIds["contact-turnstile"]
-);
+    turnstileWidgetIds["contact-turnstile"]
+  );
 
   if (!turnstileToken) {
-    alert(
-      "Kérlek, végezd el a biztonsági ellenőrzést az üzenet elküldése előtt."
-    );
+    alert("Kérlek, végezd el a biztonsági ellenőrzést.");
     return;
   }
 
   try {
     const response = await fetch(
-      "https://iranytu-kapcsolat.michaela-kovacs2025.workers.dev/",
+      "https://script.google.com/macros/s/AKfycbzUICPEDzPv7G9NLjppg_pcmWA1UPK_rWd35j6TX8toYFntl-GO-36Lj9M8dGBrSA5i/exec",
       {
         method: "POST",
         headers: {
-          "Content-Type": "application/json",
+          "Content-Type": "text/plain;charset=UTF-8",
         },
         body: JSON.stringify({
           type: "contact",
@@ -473,28 +489,29 @@ const submit = async (event: FormEvent<HTMLFormElement>) => {
       }
     );
 
-    if (!response.ok) {
-      throw new Error("Az üzenetküldés sikertelen.");
+    const result = await response.json();
+
+    if (!response.ok || !result.success) {
+      throw new Error("Sikertelen üzenetküldés.");
     }
 
     setFormSent(true);
     form.reset();
-    window.turnstile?.reset(
-  turnstileWidgetIds["contact-turnstile"]
-);
+
   } catch (error) {
     console.error("Kapcsolatfelvételi hiba:", error);
-    alert(
-      "Nem sikerült elküldeni az üzenetet. Kérlek, próbáld újra később."
-    );
+    alert("Nem sikerült elküldeni az üzenetet. Kérlek, próbáld újra később.");
+  } finally {
     window.turnstile?.reset(
-  turnstileWidgetIds["contact-turnstile"]
-);
+      turnstileWidgetIds["contact-turnstile"]
+    );
   }
 };
 
 
+
   
+
 const submitNewsletter = async (event: FormEvent<HTMLFormElement>) => {
   event.preventDefault();
 
@@ -511,8 +528,8 @@ const submitNewsletter = async (event: FormEvent<HTMLFormElement>) => {
   }
 
   const turnstileToken = window.turnstile?.getResponse(
-  turnstileWidgetIds["newsletter-turnstile"]
-);
+    turnstileWidgetIds["newsletter-turnstile"]
+  );
 
   if (!turnstileToken) {
     alert("Kérlek, végezd el a biztonsági ellenőrzést.");
@@ -521,11 +538,11 @@ const submitNewsletter = async (event: FormEvent<HTMLFormElement>) => {
 
   try {
     const response = await fetch(
-      "https://iranytu-kapcsolat.michaela-kovacs2025.workers.dev/",
+      "https://script.google.com/macros/s/AKfycbzUICPEDzPv7G9NLjppg_pcmWA1UPK_rWd35j6TX8toYFntl-GO-36Lj9M8dGBrSA5i/exec",
       {
         method: "POST",
         headers: {
-          "Content-Type": "application/json",
+          "Content-Type": "text/plain;charset=UTF-8",
         },
         body: JSON.stringify({
           type: "newsletter",
@@ -537,25 +554,27 @@ const submitNewsletter = async (event: FormEvent<HTMLFormElement>) => {
       }
     );
 
-    if (!response.ok) {
-      throw new Error("Sikertelen feliratkozási kérelem.");
+    const result = await response.json();
+
+    if (!response.ok || !result.success) {
+      throw new Error("Sikertelen feliratkozás.");
     }
 
     setNewsletterPrepared(true);
     form.reset();
-    window.turnstile?.reset(
-  turnstileWidgetIds["newsletter-turnstile"]
-);
 
-    alert("A feliratkozási kérelmedet sikeresen elküldtük!");
+    alert("Sikeresen feliratkoztál a hírlevélre!");
+
   } catch (error) {
     console.error("Hírlevélküldési hiba:", error);
-    alert("Nem sikerült elküldeni a kérelmet. Próbáld újra később.");
+    alert("Nem sikerült a feliratkozás. Próbáld újra később.");
+  } finally {
     window.turnstile?.reset(
-  turnstileWidgetIds["contact-turnstile"]
-);
+      turnstileWidgetIds["newsletter-turnstile"]
+    );
   }
 };
+
 
 
   const menuLinks = (items: MenuPage[]) => items.map((item) => (
@@ -580,7 +599,7 @@ const submitNewsletter = async (event: FormEvent<HTMLFormElement>) => {
         <div className="container header-inner">
           <AppLink lang={lang} page="home" className="brand" aria-label={t.brand} data-testid="brand-home">
             <img src={publicAsset('logo-iranytu.png')} alt="" />
-            <span><span className="brand-title">Iránytű Neurodiverz<br />Karrier Műhely</span><span className="brand-sub">{t.tagline}</span></span>
+            <span><span className="brand-title">Iránytű Neurodiverz<br />Karrier Program</span><span className="brand-sub">{t.tagline}</span></span>
           </AppLink>
           <nav className="desktop-nav" aria-label={lang === 'hu' ? 'Fő navigáció' : 'Main navigation'}>
             {navLink('about')}
@@ -991,10 +1010,10 @@ useEffect(() => {
   />
   <span>
     {lang === 'hu'
-      ? 'Hozzájárulok, hogy az Iránytű Neurodiverz Karrier Műhely hírleveleket küldjön nekem e-mailben.'
+      ? 'Hozzájárulok, hogy az Iránytű Neurodiverz Karrier Program hírleveleket küldjön nekem e-mailben.'
       : lang === 'de'
-      ? 'Ich stimme zu, E-Mail-Newsletter von Iránytű Neurodiverz Karrier Műhely zu erhalten.'
-      : 'I agree to receive email newsletters from Iránytű Neurodiverz Karrier Műhely.'}
+      ? 'Ich stimme zu, E-Mail-Newsletter von Iránytű Neurodiverz Karrier Program zu erhalten.'
+      : 'I agree to receive email newsletters from Iránytű Neurodiverz Karrier Program.'}
   </span>
   <div
   id="newsletter-turnstile"
