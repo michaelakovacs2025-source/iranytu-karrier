@@ -889,40 +889,29 @@ useEffect(() => {
     <h3>{name}</h3>
     <p>{text}</p>
 
-    {index < 2 && (
-      <a
-        href={workshopLinks[index]}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="button"
-        style={{ marginTop: 12 }}
-      >
-        {lang === 'hu' ? 'Esemény megtekintése' : lang === 'de' ? 'Veranstaltung ansehen' : 'View event'}
+    {index === 0 && (
+      <a href={workshopLinks[0]} target="_blank" rel="noopener noreferrer" className="button" style={{ marginTop: 16 }}>
+        Álláskeresési workshop – Facebook-esemény
+      </a>
+    )}
+
+    {index === 1 && (
+      <a href={workshopLinks[1]} target="_blank" rel="noopener noreferrer" className="button" style={{ marginTop: 16 }}>
+        Önismereti workshop – Facebook-esemény
       </a>
     )}
 
     {index === 3 && (
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 12 }}>
-        {workshopLinks.slice(2).map((url, linkIndex) => (
-          <a
-            key={url}
-            href={url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="button"
-          >
-            {lang === 'hu'
-              ? `Szupervíziós esemény ${linkIndex + 1}`
-              : lang === 'de'
-                ? `Supervisionsveranstaltung ${linkIndex + 1}`
-                : `Supervision event ${linkIndex + 1}`}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 16 }}>
+        {workshopLinks.slice(2).map((url, i) => (
+          <a key={url} href={url} target="_blank" rel="noopener noreferrer" className="button">
+            {`Csoportos szupervízió – ${i + 1}. esemény`}
           </a>
         ))}
       </div>
     )}
   </article>
-))}
- <article className="resource-card" key={name}><span className="eyebrow">{t.nav.workshops}</span><h3>{name}</h3><p>{text}</p></article>)}</div><p style={{ marginTop: 28 }}>{t.available}</p><AppLink lang={lang} page="contact" className="button" data-testid="button-workshop-contact">{t.interest}<ArrowRight size={16} /></AppLink></Article>}
+))}</div><p style={{ marginTop: 28 }}>{t.available}</p><AppLink lang={lang} page="contact" className="button" data-testid="button-workshop-contact">{t.interest}<ArrowRight size={16} /></AppLink></Article>}
         {page === 'supervision' && <Article aside={t.page.supervision[0]}><h2 style={{ fontSize: 'clamp(18px, 2.3vw, 32px)', fontWeight: 700, whiteSpace: 'nowrap', letterSpacing: '-0.03em' }}>{t.page.supervision[0]}</h2><p className="supervision-lead">{t.page.supervision[1]}</p>{t.supervisionParagraphs.map((paragraph) => <p key={paragraph} style={{ marginBottom: '24px' }}>{paragraph}</p>)}<AppLink lang={lang} page="contact" className="button" style={{ marginTop: '32px' }} data-testid="button-supervision-contact">{t.linkContact}<ArrowRight size={16} /></AppLink></Article>}
         {page === 'prices' && <Article aside={t.sections.rates}><h2>{t.pricesTitle}</h2><PricePanel t={t} /><p>{t.priceExplain}</p><p>{lang === 'hu' ? 'Az első beszélgetés után te döntöd el, szeretnéd-e folytatni a közös munkát.' : lang === 'de' ? 'Nach dem Erstgespräch entscheidest du selbst, ob du die Zusammenarbeit fortsetzen möchtest.' : 'After the introductory call, you decide whether you would like to continue.'}</p><h2>{t.sections.goodToKnow}</h2><p>{t.trust}</p><AppLink lang={lang} page="contact" className="button" data-testid="button-pricing-contact">{t.linkIntro}<ArrowRight size={16} /></AppLink></Article>}
         {page === 'articles' && <Article aside={t.page.articles[0]}><p>{lang === 'hu' ? 'Hogyan találhatod meg a hozzád illő munkát? Hogyan ismerheted fel az erősségeidet? Mit tehetsz, ha a munkahelyi elvárások túl sok energiát igényelnek?' : lang === 'de' ? 'Wie findest du passende Arbeit? Wie erkennst du deine Stärken? Was kannst du tun, wenn berufliche Anforderungen zu viel Energie kosten?' : 'How can you find work that suits you? How can you recognise your strengths? What can help when work demands too much energy?'}</p><div className="resource-grid">{t.knowledge.map((name, i) => <article className="resource-card" key={name}><span className="eyebrow">{lang === 'hu' ? 'Útmutató' : lang === 'de' ? 'Perspektive' : 'Field note'} · 0{i + 1}</span><h3>{name}</h3><p>{t.knowledgeText[i]}</p></article>)}</div><h2>{t.sections.blog}</h2><p>{lang === 'hu' ? 'A cikkekben felvetett kérdéseket a saját helyzetedre is alkalmazhatod. Nem kell minden tanácsot magadra érvényesnek tekintened: azt keresd, ami neked valóban hasznos.' : lang === 'de' ? 'Du kannst die Fragen aus den Artikeln auf deine eigene Situation beziehen. Nicht jeder Hinweis muss für dich passen – nimm mit, was tatsächlich hilfreich ist.' : 'You can apply the questions in these articles to your own situation. Not every suggestion needs to fit; look for what is genuinely useful to you.'}</p><AppLink lang={lang} page="career" className="button secondary small" data-testid="link-articles-career">{t.allServices}<ArrowRight size={16} /></AppLink></Article>}
