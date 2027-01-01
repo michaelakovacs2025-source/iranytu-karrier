@@ -188,7 +188,7 @@ const copy = {
     whyText: 'I am Kovács Michaela. With 20 years of HR experience and a background as an HR leader, I understand how workplaces operate, what employers expect and how hiring works. As a qualified supervisor, I value reflection and finding individual solutions.',
     meet: 'Get to know me', nextTitle: 'Let’s find your next step!', nextText: 'If you are not yet sure what kind of support you need, we can use a free 30-minute introductory call to discuss your situation, goals and possible ways of working together. The conversation does not commit you to anything.',
     page: {
-      about: ['Kovács Michaela — Career and Vocational Guidance Mentor and Supervisor for autistic and ADHD people', 'I bring HR experience and a supervisory perspective to your career journey.'],
+      about: ['Kovács Michaela — Career Mentor and Supervisor for autistic and ADHD people', 'I bring HR experience and a supervisory perspective to your career journey.'],
       career: ['One-to-one career mentoring for autistic and ADHD adults', 'Find the kind of work and working environment where you can thrive.'],
       mentoring: ['Mentoring shaped around your questions', 'A one-to-one process tailored to your situation—from workplace difficulties to your next career move.'],
       supervision: ['Individual and group supervision for autistic and ADHD adults', 'Understand your situations, reactions and possibilities more clearly.'],
